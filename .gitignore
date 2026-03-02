@@ -1,0 +1,46 @@
+﻿# Build directories
+/build/
+/dist/
+*.o
+*.a
+*.so
+*.elf
+*.bin
+*.map
+
+# ESP-IDF
+sdkconfig.old
+sdkconfig.h
+.iot_tools/
+/dependencies.lock.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+/logs/
+
+# Binary/Temp
+*.tmp
+*.temp
+
+# Python
+__pycache__/
+*.py[cod]
+*.class
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets
+.env
+*.key
+*.pem

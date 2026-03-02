@@ -1,0 +1,25 @@
+﻿ESP32 pH Controller – Versión 3.0 Comercial
+Copyright © 2026 Mattia Baroni
+
+TODOS LOS DERECHOS RESERVADOS
+
+Este código fuente y la documentación asociada son propiedad intelectual
+privada. La reproducción, distribución, modificación o uso sin autorización
+explícita está PROHIBIDO.
+
+Uso autorizado:
+- Desarrollo interno
+- Testing
+- Evaluación técnica (con consentimiento)
+
+Para licencias comerciales, contactar a:
+mattia.baroni@example.com
+
+DESCARGO DE RESPONSABILIDAD:
+Este software se proporciona "TAL CUAL" sin garantías de ningún tipo.
+El autor no es responsable de daños directos, indirectos, incidentales
+o consecuentes derivados del uso de este software.
+
+DISPOSITIVOS MÉDICOS / CRÍTICOS:
+Este software NO debe usarse en aplicaciones médicas o de seguridad crítica
+sin validación exhaustiva, testing y certificación profesional.

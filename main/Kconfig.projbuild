@@ -1,0 +1,29 @@
+﻿menu "pH Controller Configuration"
+
+    config WIFI_SSID
+        string "WiFi SSID"
+        default ""
+        help
+            SSID of the target AP
+
+    config WIFI_PASSWORD
+        string "WiFi Password"
+        default ""
+        help
+            WiFi password (WPA or WPA2)
+
+    config PH_TARGET
+        float "Target pH"
+        default 7.0
+        range 6.0 8.0
+        help
+            Target pH value for the system
+
+    config PH_HYSTERESIS
+        float "pH Hysteresis"
+        default 0.2
+        range 0.05 0.5
+        help
+            Hysteresis band to prevent oscillation
+
+endmenu
